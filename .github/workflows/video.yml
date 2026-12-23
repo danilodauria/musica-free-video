@@ -1,0 +1,60 @@
+name: Video musicale
+
+# Crea il video di un brano di Musica Free e lo allega a una Release di GitHub.
+# Si avvia a mano (Actions -> Video musicale -> Run workflow) oppure
+# quando cambiano il catalogo, lo script o questo file.
+
+on:
+  workflow_dispatch:
+    inputs:
+      brano:
+        description: "ID del brano (es. cielo-d-acciaio)"
+        required: true
+        default: "cielo-d-acciaio"
+  push:
+    paths:
+      - "catalogo-video.json"
+      - "script/**"
+      - ".github/workflows/video.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica il repository
+        uses: actions/checkout@v4
+
+      - name: Prepara Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa ffmpeg e Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python -m pip install --quiet pillow imageio-ffmpeg
+
+      - name: Crea il video
+        env:
+          BRANO: ${{ github.event.inputs.brano || 'cielo-d-acciaio' }}
+        run: |
+          python script/crea_video.py --brano "$BRANO" --out dist --crf 28
+
+      - name: Pubblica la Release (MP4, SRT, locandina, testi)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANO: ${{ github.event.inputs.brano || 'cielo-d-acciaio' }}
+        run: |
+          TAG="video-$BRANO"
+          gh release delete "$TAG" --yes --cleanup-tag || true
+          gh release create "$TAG" \
+            "dist/$BRANO.mp4" \
+            "dist/$BRANO.srt" \
+            "dist/$BRANO-locandina.jpg" \
+            "dist/$BRANO-youtube.txt" \
+            --title "$BRANO — video per YouTube" \
+            --notes-file "dist/$BRANO-youtube.txt"

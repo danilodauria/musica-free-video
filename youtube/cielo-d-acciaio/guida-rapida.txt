@@ -1,0 +1,38 @@
+KIT YOUTUBE — "Cielo d'acciaio" di Danilo D'Auria (Musica Free)
+==============================================================
+
+1) SCARICA IL VIDEO
+   Il file MP4 (1920x1080, 3:09) e' nella pagina della galleria:
+   https://musica-free-video-mpedde.freebuff.site
+   pulsante "Scarica il video MP4".
+
+2) CARICA SU YOUTUBE STUDIO
+   youtube.com -> Crea -> Carica video -> scegli il file MP4.
+   Titolo e descrizione: copiali da 03-testi-per-youtube.txt
+   (sezione TITOLO e sezione DESCRIZIONE).
+   Tag: copiali dalla sezione TAG.
+
+3) SOTTOTITOLI
+   Nel video, sezione "Sottotitoli" -> Aggiungi lingua Italiano ->
+   Carica file -> scegli 01-sottotitoli.srt.
+   I tempi sono gia' sincronizzati con la voce.
+
+4) LOCANDINA (MINIATURA)
+   Sezione "Miniatura" -> Carica miniatura -> scegli
+   02-locandina-1280x720.jpg (formato 16:9, 1280x720).
+
+5) DICHIARAZIONE CONTENUTO AI
+   Nella sezione "Allineamento" (Altered content) rispondi SI alla
+   domanda "Contenuto modificato o sintetico": immagini e musica sono
+   generate con intelligenza artificiale.
+
+6) NON MONETIZZARE
+   Il testo e' CC BY-NC-ND 4.0 e la musica e' fatta con Suno AI
+   (piano gratuito, uso non commerciale). Niente annunci, niente
+   abbonamenti a pagamento. Il video si condivide gratis, citando
+   l'autore Danilo D'Auria e il link a Musica Free:
+   https://danilodauria.github.io/musica-free/
+
+Capitoli (gia' presenti nella descrizione):
+0:08 Strofa 1 - 0:52 Pre-Ritornello - 1:00 Ritornello -
+1:18 Strofa 2 - 2:11 Bridge - 2:37 Ritornello Finale

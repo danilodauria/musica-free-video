@@ -1,0 +1,7 @@
+dist/
+build/
+.cache/
+fonti/
+__pycache__/
+*.pyc
+.DS_Store
