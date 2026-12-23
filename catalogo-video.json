@@ -1,0 +1,175 @@
+{
+  "autore": "Danilo D'Auria",
+  "titolo": "Musica Free — Video",
+  "licenza_testi": "CC BY-NC-ND 4.0",
+  "licenza_codice": "MIT",
+  "musica": "Suno AI (piano gratuito, uso non commerciale)",
+  "sito_musica": "https://danilodauria.github.io/musica-free/",
+  "url_repo": "https://github.com/danilodauria/musica-free-video",
+  "url_video": "https://musica-free-video-mpedde.freebuff.site",
+  "catalogo_musica_free": "https://raw.githubusercontent.com/danilodauria/musica-free/main/catalogo.json",
+  "immagini_base": "https://musica-free-video-mpedde.freebuff.site/immagini",
+  "fonti_url": {
+    "titolo": "https://github.com/google/fonts/raw/main/ofl/youngserif/YoungSerif-Regular.ttf",
+    "testo": "https://github.com/google/fonts/raw/main/ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Regular.ttf",
+    "grassetto": "https://github.com/google/fonts/raw/main/ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Bold.ttf"
+  },
+  "brani": {
+    "cielo-d-acciaio": {
+      "titolo": "Cielo d'acciaio",
+      "numero": "01",
+      "anno": "2026",
+      "tipologia": "Riflessioni e Società",
+      "mp3": "https://raw.githubusercontent.com/danilodauria/musica-free/main/archivio/2026/riflessioni-e-societa/mp3/01_Cielo_d_acciaio.mp3",
+      "testo_pdf": "https://danilodauria.github.io/musica-free/archivio/2026/riflessioni-e-societa/pdf/01_Cielo_d_Acciaio_Testo_Ufficiale.pdf",
+      "outro_da": 184.3,
+      "locandina_scena": 13,
+      "scenes": [
+        {
+          "n": 1,
+          "file": "scena-01.jpg",
+          "da": 0.0,
+          "a": 8.54,
+          "moto": "zoom-in",
+          "descrizione": "Titolo: il protagonista sul tetto sotto un cielo d'acciaio, la città e gli schermi accesi lontani.",
+          "prompt": "Cinematic film still, 16:9. A young Italian man in his late twenties with short dark hair and light stubble, wearing a black leather jacket, seen from behind standing on a rooftop edge at night. Vast city skyline below, heavy steel-blue storm clouds above, cold blue light, and dozens of small glowing smartphone screens floating like distant lanterns in the dark. Moody teal and steel-blue palette with sparse warm amber highlights, dramatic rim light, shallow depth of field, subtle film grain, photorealistic. No text."
+        },
+        {
+          "n": 2,
+          "file": "scena-02.jpg",
+          "da": 8.54,
+          "a": 18.73,
+          "moto": "pan-right",
+          "descrizione": "Strofa 1: schermi e voci velenose; lui resta vero e cammina.",
+          "prompt": "Cinematic film still, 16:9. A young Italian man in his late twenties, black leather jacket, walks calmly through a dark street filled with giant floating smartphone screens glowing with sickly green light. Faceless shadowy silhouettes whisper behind him. Warm amber rim light on him. Moody teal palette, shallow depth of field, film grain, photorealistic. No text."
+        },
+        {
+          "n": 3,
+          "file": "scena-03.jpg",
+          "da": 18.73,
+          "a": 29.25,
+          "moto": "zoom-out",
+          "descrizione": "Strofa 1: il podio di vetro crolla, il gioco è già vinto.",
+          "prompt": "Cinematic film still, 16:9. A young man in a black leather jacket stands firmly on a rainy street looking up without fear at a shattered glass podium made of broken smartphone screens crashing down from above. Blurred silhouettes of a cheering crowd loom above like ghosts. Cold steel-blue storm light, warm amber highlights on his face, film grain, photorealistic. No text."
+        },
+        {
+          "n": 4,
+          "file": "scena-04.jpg",
+          "da": 29.25,
+          "a": 38.95,
+          "moto": "pan-left",
+          "descrizione": "Strofa 1: la lealtà è l'unica moneta che vale; la corazza contro il dolore.",
+          "prompt": "Cinematic close-up film still, 16:9. A worn old gold coin resting on wet dark asphalt, reflecting teal neon city lights; the hand of a young man in a black leather jacket picks it up. Warm amber glow on the coin, rainy bokeh lights in the background, steel-blue and amber palette, shallow depth of field, film grain, photorealistic. No text."
+        },
+        {
+          "n": 5,
+          "file": "scena-05.jpg",
+          "da": 38.95,
+          "a": 52.15,
+          "moto": "zoom-in",
+          "descrizione": "Strofa 1: la fortezza costruita pezzo per pezzo, la reputazione non si compra.",
+          "prompt": "Cinematic film still: a massive ancient stone fortress tower built one block at a time rising above a sea of storm clouds under a heavy steel-blue sky, a young man in a black leather jacket standing on top with arms crossed, calm and proud, warm golden light on the stone edge, epic low angle, teal and amber palette, photorealistic, film grain"
+        },
+        {
+          "n": 6,
+          "file": "scena-06.jpg",
+          "da": 52.15,
+          "a": 61.01,
+          "moto": "zoom-out",
+          "descrizione": "Pre-Ritornello: la luce che brilla più dell'oro; il veleno cade a terra.",
+          "prompt": "Cinematic film still: sunrise breaks through dark storm clouds over a hill, a young man in a black leather jacket standing bathed in radiant golden light, black ink drops falling around him and shattering on wet ground, steel-blue clouds split by golden rays, epic atmosphere, photorealistic, teal and amber palette"
+        },
+        {
+          "n": 7,
+          "file": "scena-07.jpg",
+          "da": 61.01,
+          "a": 71.77,
+          "moto": "pan-right",
+          "descrizione": "Ritornello: lasciali parlare, vai avanti forte; le porte si chiudono alle spalle.",
+          "prompt": "Cinematic film still: a young man in a black leather jacket walks forward against storm wind and rain on a wide wet city avenue, heavy iron gates closing behind him, blurred crowd left behind, steel-blue clouds with golden break at horizon, low angle, rain motion, photorealistic"
+        },
+        {
+          "n": 8,
+          "file": "scena-08.jpg",
+          "da": 71.77,
+          "a": 78.94,
+          "moto": "zoom-in",
+          "descrizione": "Ritornello: scintille di fuoco che non si spengono; il fumo delle finte verità svanisce.",
+          "prompt": "Cinematic film still: a young man in a black leather jacket stands in the rain surrounded by warm living flames rising around him, golden sparks flying into a steel-blue night sky, grey smoke silhouettes of people with phones dissolving behind him, dramatic contrast of fire and cold rain, photorealistic"
+        },
+        {
+          "n": 9,
+          "file": "scena-09.jpg",
+          "da": 78.94,
+          "a": 93.62,
+          "moto": "pan-left",
+          "descrizione": "Strofa 2: testa alta nella bufera; la vita non è un filtro, è un oceano ignoto.",
+          "prompt": "Cinematic film still: a young man in a black leather jacket walks with head held high through a heavy rainstorm, a crowd of people under umbrellas behind him staring at glowing phones, wet street with reflections, steel-blue mood, warm rim light on his face, photorealistic"
+        },
+        {
+          "n": 10,
+          "file": "scena-10.jpg",
+          "da": 93.62,
+          "a": 105.41,
+          "moto": "zoom-out",
+          "descrizione": "Strofa 2: le maschere finte volano via; lui resta se stesso, solido come pietra.",
+          "prompt": "Cinematic film still: cracked white masks and paper silhouettes blown away by wind on an empty street, a young man in a black leather jacket looking at his own reflection in a puddle, calm eyes, grounded and solid, steel-blue light with amber glow, photorealistic"
+        },
+        {
+          "n": 11,
+          "file": "scena-11.jpg",
+          "da": 105.41,
+          "a": 113.77,
+          "moto": "zoom-in",
+          "descrizione": "Strofa 2: la base è solida, la storia la scrive lui.",
+          "prompt": "Cinematic film still: a young man in a black leather jacket stands firm on a solid foundation of huge stone blocks during a thunderstorm, lightning in the distance, glowing golden abstract light lines in the air around him, head high, dramatic low angle, steel-blue and amber palette, photorealistic"
+        },
+        {
+          "n": 12,
+          "file": "scena-12.jpg",
+          "da": 113.77,
+          "a": 131.87,
+          "moto": "pan-right",
+          "descrizione": "Strofa 2: sei tu l'architetto del tuo valore, il tuo sogno è il miracolo che hai creato.",
+          "prompt": "Cinematic film still: at dawn an architect on wooden scaffolding builds a luminous statue of a standing man from golden light and stone, wind blowing blueprints, single bright star above, rooftop, steel-blue sky with warm golden light, photorealistic"
+        },
+        {
+          "n": 13,
+          "file": "scena-13.jpg",
+          "da": 131.87,
+          "a": 145.04,
+          "moto": "zoom-in",
+          "descrizione": "Bridge: il mondo punta il dito, lui guarda dritto e non abbassa la testa.",
+          "prompt": "Cinematic film still: a young man in a black leather jacket faces the camera, head up, calm and resolute, a beam of light from above on him, behind him a crowd of faceless people in dark fog, dramatic contrast, steel-blue and amber palette, photorealistic, film grain"
+        },
+        {
+          "n": 14,
+          "file": "scena-14.jpg",
+          "da": 145.04,
+          "a": 157.71,
+          "moto": "pan-left",
+          "descrizione": "Bridge: la vita è un'opera d'arte che non capiranno; cammina fiero nella sua unicità.",
+          "prompt": "Cinematic film still: a grand dark art gallery hall, a large glowing painting of a man made of golden light hanging alone on the wall, dim silhouettes of visitors ignoring it, a young man in a black leather jacket standing proud in the golden glow, steel-blue shadows, photorealistic"
+        },
+        {
+          "n": 15,
+          "file": "scena-15.jpg",
+          "da": 157.71,
+          "a": 170.58,
+          "moto": "zoom-in",
+          "descrizione": "Ritornello finale: sotto il cielo d'acciaio, fiamme che non si spengono.",
+          "prompt": "Cinematic film still: a young man in a black leather jacket stands on top of a tower above the city at dawn with arms open wide, storm clouds of steel breaking apart with golden rays, embers and flame around him, epic wide shot, teal and amber palette, photorealistic"
+        },
+        {
+          "n": 16,
+          "file": "scena-16.jpg",
+          "da": 170.58,
+          "a": 189.21,
+          "moto": "pan-right",
+          "descrizione": "Finale: autenticità; il fumo delle bugie svanisce e si cammina verso l'alba. Scheda con crediti e licenza.",
+          "prompt": "Cinematic film still: wide shot of a young man in a black leather jacket walking away down a long bridge towards a golden sunrise over the city, dark smoke and grey silhouettes dissolving behind him, steel-blue sky turning warm, hopeful epic mood, photorealistic"
+        }
+      ]
+    }
+  }
+}
