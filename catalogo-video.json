@@ -1,0 +1,28 @@
+{
+  "video": [
+    {
+      "id": "la-ferita-del-rifiuto",
+      "titolo": "La ferita del rifiuto",
+      "sottotitolo": "Musica Free, brano 02 (2026) — Lyric Video ufficiale (versione drone)",
+      "anno": 2026,
+      "durata": "2:58",
+      "youtube": "https://youtu.be/z244GwC3-eQ",
+      "canale": "https://www.youtube.com/@Danilo-A6Zero",
+      "video": "video/la-ferita-del-rifiuto-drone.mp4",
+      "locandina": "img/la-ferita-del-rifiuto-locandina.jpg",
+      "sottotitoli": "sottotitoli/la-ferita-del-rifiuto.srt",
+      "testoPdf": "testi/la-ferita-del-rifiuto.pdf",
+      "kit": "download/kit-youtube-la-ferita-del-rifiuto-drone.zip",
+      "capitoli": [
+        { "t": "0:00", "nome": "Intro" },
+        { "t": "0:16", "nome": "Strofa 1" },
+        { "t": "0:38", "nome": "Pre-Ritornello" },
+        { "t": "0:48", "nome": "Ritornello" },
+        { "t": "1:16", "nome": "Strofa 2" },
+        { "t": "1:38", "nome": "Pre-Ritornello" },
+        { "t": "1:49", "nome": "Ritornello Finale" },
+        { "t": "2:13", "nome": "Outro" }
+      ]
+    }
+  ]
+}

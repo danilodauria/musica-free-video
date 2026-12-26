@@ -1,47 +1,20 @@
-# Licenze dei contenuti — Musica Free · Video
-
-Questo progetto usa **le stesse licenze di Musica Free**
-(https://danilodauria.github.io/musica-free/).
+# Licenza dei contenuti — Video Musica Free
 
 ## Testi
+I testi dei brani sono opera originale di Danilo D'Auria e sono distribuiti sotto licenza
+**Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0)**.
 
-**Testi originali scritti e ideati da Danilo D'Auria.**
+- È consentito il download e la condivisione gratuita citando l'autore.
+- Vietato qualsiasi uso commerciale.
+- Vietato la modifica del testo senza autorizzazione scritta.
 
-I testi di questi video sono distribuiti sotto licenza
-**Creative Commons Attribuzione — Non commerciale — Non opere derivate 4.0
-Internazionale (CC BY-NC-ND 4.0)**.
+Testo completo della licenza: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it
 
-- Licenza: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it
-- Testo legale: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.it
+## Musica e arrangiamento
+Realizzati con Suno AI (piano gratuito, uso non commerciale). Uso non commerciale.
 
-**È consentito** scaricare, guardare e condividere i video gratuitamente,
-citando l'autore (Danilo D'Auria) e il link a Musica Free.
-
-**È vietato** qualsiasi uso commerciale e qualsiasi modifica del testo
-senza autorizzazione scritta. Per un video, questo vale anche per i
-sottotitoli e per le didascalie che riportano il testo.
-
-## Musica
-
-**Musica e arrangiamento realizzati con il supporto di strumenti di
-Intelligenza Artificiale (Suno AI — piano gratuito, uso non commerciale).**
-
-Per questo motivo i video sono **non commerciali**: non attivare la
-monetizzazione, gli annunci o gli abbonamenti a pagamento su YouTube.
-
-## Scene e immagini
-
-Le immagini delle scene sono **generate con intelligenza artificiale**
-(Freebuff e Pollinations) a partire dal testo del brano. Non sono fotografie
-né disegni di persone reali. I prompt sono in `catalogo-video.json`.
+## Scene
+Immagini generate con strumenti di intelligenza artificiale, animate con effetto drone.
 
 ## Codice
-
-Il codice del progetto (script, workflow, pagina) è distribuito con
-**licenza MIT** — vedi `LICENZA-CODICE-MIT.txt`.
-
-## Caratteri tipografici
-
-Young Serif e Atkinson Hyperlegible, distribuiti con licenza SIL Open Font
-License 1.1 (https://openfontlicense.org). Vengono scaricati da Google Fonts
-al momento della creazione del video e non sono inclusi nel repository.
+Il codice del sito è distribuito sotto licenza MIT (vedi `LICENZA-CODICE-MIT.txt`).

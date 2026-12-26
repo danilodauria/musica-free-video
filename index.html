@@ -1,1 +1,247 @@
-__INDEX__
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Video Musica Free · Danilo D'Auria</title>
+<meta name="description" content="Video musicali generati dai brani di Musica Free di Danilo D'Auria. Primo video: La ferita del rifiuto (Lyric Video ufficiale, versione drone).">
+<meta name="theme-color" content="#14232e">
+<link rel="canonical" href="https://danilodauria.github.io/musica-free-video/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --notte:#14232e; --notte2:#1d3443; --brace:#b8400c; --fuoco:#e8702a; --oro:#f2b33d; --alba:#fde9b0;
+    --bg:#fbf6ee; --foglio:#ffffff; --ink:#1c2730; --ink2:#4f5c68; --linea:#e6dccb; --morbido:#fbeedd;
+    --verde:#2a7043; --verde-morbido:#e2f1e6;
+    --f-display:"Young Serif","Iowan Old Style",Georgia,serif;
+    --f-body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+    --f-mono:ui-monospace,SFMono-Regular,Consolas,monospace;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:1rem;line-height:1.6;-webkit-text-size-adjust:100%}
+  h1,h2,h3{font-family:var(--f-display);font-weight:400;line-height:1.15;margin:0}
+  a{color:var(--brace);text-underline-offset:3px}
+  a:hover{color:var(--fuoco)}
+  :focus-visible{outline:3px solid var(--fuoco);outline-offset:2px}
+  .wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+  .salta{position:absolute;left:-9999px;top:0;background:var(--foglio);padding:12px 18px;z-index:100}
+  .salta:focus{left:12px;top:12px}
+
+  .legale{position:sticky;top:0;z-index:50;background:var(--notte);color:#eef3f6;border-bottom:3px solid var(--oro);font-size:.8rem;line-height:1.4}
+  .legale .wrap{display:flex;gap:8px 18px;align-items:flex-start;justify-content:space-between;padding:8px 0;flex-wrap:wrap}
+  .legale p{margin:0;max-width:120ch}
+  .legale b{color:var(--alba)}
+  .legale .lic{font-family:var(--f-mono);font-size:.78rem;background:var(--oro);color:var(--notte);border-radius:6px;padding:3px 9px;white-space:nowrap;font-weight:700}
+
+  .testa{background:linear-gradient(160deg,var(--notte) 0%,var(--notte2) 100%);color:#f6efe4;padding:44px 0 38px}
+  .testa .occhiello{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--oro);margin:0 0 12px}
+  .testa h1{font-size:clamp(1.9rem,4.4vw,3rem);max-width:24ch;color:#fff}
+  .testa .sommario{color:#d3dde4;max-width:62ch;margin:14px 0 0}
+  .azioni-testa{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .bottone{font:700 .95rem var(--f-body);border-radius:10px;padding:11px 18px;border:1px solid transparent;cursor:pointer;background:var(--fuoco);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+  .bottone:hover{background:#d2601f;color:#fff}
+  .bottone.secondario{background:transparent;color:#fff;border-color:#4a6472}
+  .bottone.secondario:hover{border-color:var(--oro);color:var(--alba)}
+  .bottone.chiaro{background:var(--foglio);color:var(--brace);border-color:var(--linea)}
+  .bottone.chiaro:hover{background:var(--morbido);color:var(--brace)}
+  .bottone.minuto{font-size:.85rem;padding:8px 13px}
+
+  main{padding:30px 0 10px}
+  .scheda{background:var(--foglio);border:1px solid var(--linea);border-radius:var(--r);padding:22px;display:grid;gap:16px;box-shadow:0 10px 30px -22px rgba(20,35,46,.5)}
+  .scheda .cima{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .scheda .poster{flex:0 0 260px;max-width:100%;border-radius:10px;overflow:hidden;border:1px solid var(--linea)}
+  .scheda .poster img{display:block;width:100%;height:auto}
+  .scheda h2{font-size:1.6rem}
+  .scheda .meta{font-family:var(--f-mono);font-size:.78rem;color:var(--ink2);margin:4px 0 0}
+  .scheda .crediti{font-size:.86rem;color:var(--ink2);margin:0}
+  .video-box{border-radius:10px;overflow:hidden;border:1px solid var(--linea);background:#000}
+  .video-box video{display:block;width:100%;height:auto;max-height:70vh}
+  .scarichi{display:flex;flex-wrap:wrap;gap:10px}
+  .scarichi a,.scarichi button{font-size:.88rem;font-weight:700;text-decoration:none;border:1px solid var(--linea);border-radius:9px;padding:9px 13px;color:var(--brace);background:var(--bg);cursor:pointer;font-family:inherit}
+  .scarichi a:hover,.scarichi button:hover{background:var(--morbido);color:var(--brace)}
+  .scarichi .primario{background:var(--fuoco);color:#fff;border-color:var(--fuoco)}
+  .scarichi .primario:hover{background:#d2601f;color:#fff}
+  .scarichi .canale{background:var(--notte);color:var(--alba);border-color:var(--notte)}
+  .scarichi .canale:hover{background:var(--notte2);color:#fff}
+
+  .capitoli{border-top:1px dashed var(--linea);padding-top:14px}
+  .capitoli h3{font-size:1.1rem;margin-bottom:8px}
+  .capitoli ul{margin:0;padding-left:20px;color:var(--ink2);font-size:.92rem;line-height:1.7}
+  .capitoli li{margin:2px 0}
+  .capitoli b{font-family:var(--f-mono);color:var(--fuoco);margin-right:6px}
+
+  details.testo{border-top:1px dashed var(--linea);padding-top:10px}
+  details.testo summary{cursor:pointer;font-weight:700;font-size:.92rem;color:var(--brace)}
+  details.testo pre{font-family:var(--f-body);font-size:.92rem;line-height:1.65;white-space:pre-wrap;margin:12px 0 0;color:var(--ink2);max-height:420px;overflow:auto}
+
+  .piede{background:var(--notte);color:#c9d3da;margin-top:44px;padding:38px 0 30px;font-size:.9rem}
+  .piede h2{font-size:1.15rem;color:#fff;margin-bottom:10px}
+  .piede a{color:var(--alba)}
+  .piede .due{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px}
+  .piede .minuto{font-size:.82rem;color:#9fb0ba}
+  .piede .azioni-piede{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .piede .bottone.chiaro{background:var(--foglio);color:var(--brace)}
+
+  @media (max-width:640px){
+    .legale{position:static}
+    .testa{padding:32px 0 34px}
+    .scheda .poster{flex:1 1 100%}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="salta" href="#contenuto">Salta al contenuto</a>
+
+<div class="legale" role="region" aria-label="Crediti legali e condizioni di download">
+  <div class="wrap">
+    <div>
+      <p><b>Crediti legali e condizioni di download gratuito.</b> Testi originali scritti e ideati da Danilo D'Auria. Musica e arrangiamento con strumenti di Intelligenza Artificiale (Suno AI — piano gratuito, uso non commerciale). I testi sono sotto licenza <b>CC BY-NC-ND 4.0</b>: download e condivisione gratuita citando l'autore, vietato l'uso commerciale e la modifica del testo senza autorizzazione scritta.</p>
+    </div>
+    <span class="lic">CC BY-NC-ND 4.0</span>
+  </div>
+</div>
+
+<header class="testa">
+  <div class="wrap">
+    <p class="occhiello">Video Musica Free · Danilo D'Auria</p>
+    <h1>Video musicali dai miei brani.</h1>
+    <p class="sommario">I video nascono dai testi di Musica Free: immagini generate con l'intelligenza artificiale, animate come riprese da un drone, con il testo che scorre in sincrono con la voce. Guardali, scaricali e condividili gratis.</p>
+    <div class="azioni-testa">
+      <a class="bottone canale" href="https://www.youtube.com/@Danilo-A6Zero" target="_blank" rel="noopener">▶ Canale YouTube</a>
+      <a class="bottone secondario" href="https://danilodauria.github.io/musica-free/" target="_blank" rel="noopener">Ascolta la musica</a>
+      <a class="bottone secondario" href="https://github.com/danilodauria/musica-free-video" target="_blank" rel="noopener">Repository su GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="contenuto">
+  <article class="scheda" id="la-ferita-del-rifiuto">
+    <div class="cima">
+      <div class="poster">
+        <img src="https://musica-free-video-mpedde.freebuff.site/img/la-ferita-del-rifiuto-locandina.jpg" alt="Locandina del video La ferita del rifiuto" width="1280" height="720">
+      </div>
+      <div style="flex:1 1 320px;min-width:0">
+        <h2>La ferita del rifiuto</h2>
+        <p class="meta">Musica Free · brano 02 · 2026 · durata 2:58 · Lyric Video ufficiale (versione drone)</p>
+        <p class="crediti">Testo: Danilo D'Auria · Musica e arrangiamento: Suno AI (piano gratuito, uso non commerciale) · Scene: immagini generate con intelligenza artificiale, animate con effetto drone.</p>
+        <div class="scarichi" style="margin-top:12px">
+          <a class="primario" href="https://musica-free-video-mpedde.freebuff.site/video/la-ferita-del-rifiuto-drone.mp4" download>⬇ Scarica il video MP4</a>
+          <a href="testi/la-ferita-del-rifiuto.pdf" download target="_blank" rel="noopener">⬇ Testo in PDF</a>
+          <a href="sottotitoli/la-ferita-del-rifiuto.srt" download>⬇ Sottotitoli SRT</a>
+          <a href="https://musica-free-video-mpedde.freebuff.site/img/la-ferita-del-rifiuto-locandina.jpg" download>⬇ Locandina</a>
+          <a href="https://musica-free-video-mpedde.freebuff.site/download/kit-youtube-la-ferita-del-rifiuto-drone.zip" download>⬇ Kit completo per YouTube (ZIP)</a>
+          <a class="canale" href="https://youtu.be/z244GwC3-eQ" target="_blank" rel="noopener">▶ Guarda su YouTube</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-box">
+      <video controls preload="metadata" poster="https://musica-free-video-mpedde.freebuff.site/img/la-ferita-del-rifiuto-locandina.jpg">
+        <source src="https://musica-free-video-mpedde.freebuff.site/video/la-ferita-del-rifiuto-drone.mp4" type="video/mp4">
+        Il tuo browser non riproduce il video. <a href="https://musica-free-video-mpedde.freebuff.site/video/la-ferita-del-rifiuto-drone.mp4">Scaricalo qui</a>.
+      </video>
+    </div>
+
+    <div class="capitoli">
+      <h3>Capitoli</h3>
+      <ul>
+        <li><b>0:00</b> Intro</li>
+        <li><b>0:16</b> Strofa 1</li>
+        <li><b>0:38</b> Pre-Ritornello</li>
+        <li><b>0:48</b> Ritornello</li>
+        <li><b>1:16</b> Strofa 2</li>
+        <li><b>1:38</b> Pre-Ritornello</li>
+        <li><b>1:49</b> Ritornello Finale</li>
+        <li><b>2:13</b> Outro</li>
+      </ul>
+    </div>
+
+    <details class="testo">
+      <summary>Leggi il testo ufficiale</summary>
+      <pre>Non è che non valessi...
+È che da piccoli abbiamo imparato a tradurre il silenzio in colpa.
+
+[Strofa 1]
+Seduti in fondo al banco, l'aria pesa come piombo
+Un invito mai arrivato, un nome perso nello sfondo
+Ti dicono «fai il bravo», ma tu leggi «non sei abbastanza»
+Cuciamo una corazza coi fili della distanza
+Da grandi cambia il palco, non cambia la paura
+Ogni sguardo sembra un voto, ogni parola una misura
+Così ti metti in pausa prima ancora di partire
+Chiudi la porta a chiave per non doverla subire
+
+[Pre-Ritornello]
+E se poi dico troppo?
+E se poi resto solo?
+Meglio restare in ombra che rischiare un altro volo
+
+[Ritornello]
+È la ferita del rifiuto, un eco dentro le ossa
+Che fa credere estraneo anche dentro la tua fossa
+Ma non è una condanna, è solo un vecchio allarme
+Un bambino che chiedeva di non doversi disarmare
+Respiro al bordo, non scappo più dal mio nome
+Anche se trema la voce, non è più quello il padrone
+Non è più quello il padrone
+
+[Strofa 2]
+C'è chi sparisce per primo, chi alza muri di cemento
+Chi recita la parte per sembrare sempre attento
+Un messaggio senza risposta diventa un processo intero
+E il dubbio fa da giudice su ciò che è vero
+Ma osserva la crepa: non è un difetto di fabbrica
+È il punto dove la storia ha smesso di essere pratica
+Hai chiesto ascolto, non un'altra fuga via
+Non l'ennesima maschera a fare da compagnia
+
+[Pre-Ritornello]
+Non devo vincere il mondo per avere un posto al sole
+Non devo farmi piccolo per meritare parole
+Lascio cadere il copione...
+
+[Ritornello Finale]
+È la ferita del rifiuto, un eco dentro le ossa
+Ma oggi ha meno voce: oggi la sposto, non m'affossa
+Ma non è una condanna, è solo un vecchio allarme
+Un pezzo di memoria che non deve più bruciarmi
+Resto qui intero, anche se il mondo non applaude
+La mia presenza vale senza chiedere licenza o laude
+
+[Outro]
+Chi resta davvero non ti chiede di sparire.</pre>
+    </details>
+
+    <p style="font-size:.85rem;color:var(--ink2);margin:0">Il video è pubblicato senza scopo di lucro. Le immagini delle scene, la musica e l'arrangiamento sono realizzati con strumenti di intelligenza artificiale. Il testo è originale e scritto da Danilo D'Auria.</p>
+  </article>
+
+  <p style="font-size:.9rem;color:var(--ink2);margin:20px 0 0">Altri video arriveranno presto. Per suggerimenti o per un brano specifico, scrivi dal sito principale.</p>
+</main>
+
+<footer class="piede">
+  <div class="wrap due">
+    <div>
+      <h2>Crediti e licenza</h2>
+      <p><b>Testi originali scritti e ideati da Danilo D'Auria.</b> Musica e arrangiamento realizzati con il supporto di strumenti di Intelligenza Artificiale (Suno AI — piano gratuito, uso non commerciale).</p>
+      <p>I testi di quest'opera sono distribuiti sotto licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it" target="_blank" rel="noopener">Creative Commons Attribuzione - Non commerciale - Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0)</a>.</p>
+      <p>È consentito il download e la condivisione gratuita citando l'autore. Vietato qualsiasi uso commerciale o modifica del testo senza autorizzazione scritta.</p>
+    </div>
+    <div>
+      <h2>Il progetto</h2>
+      <p>Video Musica Free è parte di <a href="https://danilodauria.github.io/" target="_blank" rel="noopener">Tecnologia Gentile</a>: strumenti semplici, gratuiti e senza tracciamento. Il sito è statico, su GitHub Pages, e il catalogo è un file JSON leggibile da tutti.</p>
+      <div class="azioni-piede">
+        <a class="bottone chiaro minuto" href="catalogo-video.json">Catalogo JSON</a>
+        <a class="bottone chiaro minuto" href="https://github.com/danilodauria/musica-free-video" target="_blank" rel="noopener">Repository su GitHub</a>
+        <a class="bottone minuto" href="https://www.youtube.com/@Danilo-A6Zero" target="_blank" rel="noopener">Canale YouTube</a>
+        <a class="bottone chiaro minuto" href="https://danilodauria.github.io/musica-free/" target="_blank" rel="noopener">Musica Free</a>
+      </div>
+      <p class="minuto">Caratteri: Young Serif e Atkinson Hyperlegible.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
